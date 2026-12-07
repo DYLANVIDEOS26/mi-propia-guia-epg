@@ -1,0 +1,1247 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="Claro Video Peru EPG">
+  <channel id="4clarovideo.pe">
+    <display-name lang="es">AMERICA HD</display-name>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHD_t-290x163.png" />
+  </channel>
+  <channel id="5clarovideo.pe">
+    <display-name lang="es">PANAMERICANA</display-name>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANA_t-290x163.png" />
+  </channel>
+  <channel id="12clarovideo.pe">
+    <display-name lang="es">WILLAX</display-name>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAX_t-290x163.png" />
+  </channel>
+  <channel id="14clarovideo.pe">
+    <display-name lang="es">TV PERÚ 7.3</display-name>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73_t-290x163.png" />
+  </channel>
+  <programme start="20261207050000 -0500" stop="20261207070000 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Primera Edición Local</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207070000 -0500" stop="20261207085000 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Primera Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207085000 -0500" stop="20261207091000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207091000 -0500" stop="20261207093000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207093000 -0500" stop="20261207110000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Hoy</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207110000 -0500" stop="20261207120000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Más Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207120000 -0500" stop="20261207123500 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Mediodia</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207123500 -0500" stop="20261207124500 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207124500 -0500" stop="20261207130000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207130000 -0500" stop="20261207134000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Destilando Amor</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207134000 -0500" stop="20261207151000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Mande Quien Mande</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207151000 -0500" stop="20261207160000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Al Fondo Hay Sitio</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207160000 -0500" stop="20261207170000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Hilos Del Pasado</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207170000 -0500" stop="20261207180000 -0500" channel="4clarovideo.pe">
+    <title lang="es">El Chavo Del Ocho</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207180000 -0500" stop="20261207193000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Milagros De La Rosa</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207193000 -0500" stop="20261207210000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Esto Es Guerra</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207210000 -0500" stop="20261207220000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Al Fondo Hay Sitio</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207220000 -0500" stop="20261207230000 -0500" channel="4clarovideo.pe">
+    <title lang="es">La Vida Que Me Robaste</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207230000 -0500" stop="20261207231700 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207231700 -0500" stop="20261207232400 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207232400 -0500" stop="20261207232700 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207232700 -0500" stop="20261207234500 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207234500 -0500" stop="20261208050000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Desvelados</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208050000 -0500" stop="20261208070000 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Primera Edición Local</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208070000 -0500" stop="20261208085000 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Primera Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208085000 -0500" stop="20261208091000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208091000 -0500" stop="20261208093000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208093000 -0500" stop="20261208110000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Hoy</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208110000 -0500" stop="20261208120000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Más Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208120000 -0500" stop="20261208123500 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Mediodia</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208123500 -0500" stop="20261208124500 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208124500 -0500" stop="20261208130000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208130000 -0500" stop="20261208134000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Destilando Amor</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208134000 -0500" stop="20261208151000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Mande Quien Mande</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208151000 -0500" stop="20261208160000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Al Fondo Hay Sitio</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208160000 -0500" stop="20261208170000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Hilos Del Pasado</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208170000 -0500" stop="20261208180000 -0500" channel="4clarovideo.pe">
+    <title lang="es">El Chavo Del Ocho</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208180000 -0500" stop="20261208185000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Milagros De La Rosa</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208185000 -0500" stop="20261208193000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Milagros De La Rosa - Perú</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208193000 -0500" stop="20261208210000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Esto Es Guerra</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208210000 -0500" stop="20261208220000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Al Fondo Hay Sitio</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208220000 -0500" stop="20261208230000 -0500" channel="4clarovideo.pe">
+    <title lang="es">La Vida Que Me Robaste</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208230000 -0500" stop="20261208231700 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208231700 -0500" stop="20261208232400 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208232400 -0500" stop="20261208232700 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208232700 -0500" stop="20261208234500 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208234500 -0500" stop="20261209050000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Desvelados</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209050000 -0500" stop="20261209070000 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Primera Edición Local</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209070000 -0500" stop="20261209085000 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Primera Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209085000 -0500" stop="20261209091000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209091000 -0500" stop="20261209093000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209093000 -0500" stop="20261209110000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Hoy</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209110000 -0500" stop="20261209120000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Más Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209120000 -0500" stop="20261209123500 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Mediodia</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209123500 -0500" stop="20261209124500 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209124500 -0500" stop="20261209130000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209130000 -0500" stop="20261209134000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Destilando Amor</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209134000 -0500" stop="20261209151000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Mande Quien Mande</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209151000 -0500" stop="20261209160000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Al Fondo Hay Sitio</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209160000 -0500" stop="20261209170000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Hilos Del Pasado</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209170000 -0500" stop="20261209180000 -0500" channel="4clarovideo.pe">
+    <title lang="es">El Chavo Del Ocho</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209180000 -0500" stop="20261209193000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Milagros De La Rosa</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209193000 -0500" stop="20261209210000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Esto Es Guerra</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209210000 -0500" stop="20261209220000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Al Fondo Hay Sitio</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209220000 -0500" stop="20261209225000 -0500" channel="4clarovideo.pe">
+    <title lang="es">La Vida Que Me Robaste</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209225000 -0500" stop="20261209230000 -0500" channel="4clarovideo.pe">
+    <title lang="es">La Tinka</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209230000 -0500" stop="20261209231700 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209231700 -0500" stop="20261209232400 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209232400 -0500" stop="20261209232700 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209232700 -0500" stop="20261209234500 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209234500 -0500" stop="20261210050000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Desvelados</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210050000 -0500" stop="20261210070000 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Primera Edición Local</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210070000 -0500" stop="20261210085000 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Primera Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210085000 -0500" stop="20261210091000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210091000 -0500" stop="20261210093000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210093000 -0500" stop="20261210110000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Hoy</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210110000 -0500" stop="20261210120000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Más Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210120000 -0500" stop="20261210123500 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Mediodia</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210123500 -0500" stop="20261210124500 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210124500 -0500" stop="20261210130000 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210130000 -0500" stop="20261210134000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Destilando Amor</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210134000 -0500" stop="20261210151000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Mande Quien Mande</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210151000 -0500" stop="20261210160000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Al Fondo Hay Sitio</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210160000 -0500" stop="20261210170000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Hilos Del Pasado</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210170000 -0500" stop="20261210180000 -0500" channel="4clarovideo.pe">
+    <title lang="es">El Chavo Del Ocho</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210180000 -0500" stop="20261210185000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Milagros De La Rosa</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210185000 -0500" stop="20261210193000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Los Milagros De La Rosa - Perú</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210193000 -0500" stop="20261210210000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Esto Es Guerra</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210210000 -0500" stop="20261210220000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Al Fondo Hay Sitio</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210220000 -0500" stop="20261210230000 -0500" channel="4clarovideo.pe">
+    <title lang="es">La Vida Que Me Robaste</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210230000 -0500" stop="20261210231700 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210231700 -0500" stop="20261210232400 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Deportes</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210232400 -0500" stop="20261210232700 -0500" channel="4clarovideo.pe">
+    <title lang="es">AN: Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210232700 -0500" stop="20261210234500 -0500" channel="4clarovideo.pe">
+    <title lang="es">América Espectáculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210234500 -0500" stop="20261211050000 -0500" channel="4clarovideo.pe">
+    <title lang="es">Desvelados</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/AMERICAHD/EXPORTACION_WEB/SS/AMERICAHDWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207053000 -0500" stop="20261207060000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Nacional</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207060000 -0500" stop="20261207073000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Primera Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207073000 -0500" stop="20261207093000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Segunda Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207093000 -0500" stop="20261207100000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Quality Products</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207100000 -0500" stop="20261207101500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Fitosana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207101500 -0500" stop="20261207104500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Telebrands</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207104500 -0500" stop="20261207120000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Detrás De Cámaras</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207120000 -0500" stop="20261207130000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Primera Edición Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207130000 -0500" stop="20261207150000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Edición Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207150000 -0500" stop="20261207163000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Calle No Calla</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207163000 -0500" stop="20261207180000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Hija Del Mariachi</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207180000 -0500" stop="20261207193000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Familia Ingalls</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207193000 -0500" stop="20261207203000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Novelas Bíblicas</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207203000 -0500" stop="20261207220000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207220000 -0500" stop="20261207230000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Esta Noche</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207230000 -0500" stop="20261207234500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Vale Todo</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207234500 -0500" stop="20261208053000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Macgyver</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Nacional</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208060000 -0500" stop="20261208073000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Primera Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208073000 -0500" stop="20261208093000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Segunda Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208093000 -0500" stop="20261208100000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Quality Products</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208100000 -0500" stop="20261208101500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Fitosana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208101500 -0500" stop="20261208104500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Telebrands</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208104500 -0500" stop="20261208120000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Detrás De Cámaras</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208120000 -0500" stop="20261208130000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Primera Edición Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208130000 -0500" stop="20261208150000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Edición Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208150000 -0500" stop="20261208163000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Calle No Calla</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208163000 -0500" stop="20261208180000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Hija Del Mariachi</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208180000 -0500" stop="20261208193000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Familia Ingalls</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208193000 -0500" stop="20261208203000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Novelas Bíblicas</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208203000 -0500" stop="20261208220000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208220000 -0500" stop="20261208230000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Esta Noche</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208230000 -0500" stop="20261208234500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Vale Todo</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208234500 -0500" stop="20261209053000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Macgyver</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209053000 -0500" stop="20261209060000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Nacional</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209060000 -0500" stop="20261209073000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Primera Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209073000 -0500" stop="20261209093000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Segunda Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209093000 -0500" stop="20261209100000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Quality Products</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209100000 -0500" stop="20261209101500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Fitosana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209101500 -0500" stop="20261209104500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Telebrands</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209104500 -0500" stop="20261209120000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Detrás De Cámaras</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209120000 -0500" stop="20261209130000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Primera Edición Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209130000 -0500" stop="20261209150000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Edición Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209150000 -0500" stop="20261209163000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Calle No Calla</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209163000 -0500" stop="20261209180000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Hija Del Mariachi</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209180000 -0500" stop="20261209193000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Familia Ingalls</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209193000 -0500" stop="20261209203000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Novelas Bíblicas</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209203000 -0500" stop="20261209220000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209220000 -0500" stop="20261209230000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Esta Noche</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209230000 -0500" stop="20261209234500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Vale Todo</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209234500 -0500" stop="20261210053000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Macgyver</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210053000 -0500" stop="20261210060000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Nacional</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210060000 -0500" stop="20261210073000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Primera Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210073000 -0500" stop="20261210093000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Buenos Días Perú Segunda Edición</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210093000 -0500" stop="20261210100000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Quality Products</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210100000 -0500" stop="20261210101500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Fitosana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210101500 -0500" stop="20261210104500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Telebrands</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210104500 -0500" stop="20261210120000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Detrás De Cámaras</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210120000 -0500" stop="20261210130000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Primera Edición Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210130000 -0500" stop="20261210150000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Edición Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210150000 -0500" stop="20261210163000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Calle No Calla</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210163000 -0500" stop="20261210180000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Hija Del Mariachi</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210180000 -0500" stop="20261210193000 -0500" channel="5clarovideo.pe">
+    <title lang="es">La Familia Ingalls</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210193000 -0500" stop="20261210203000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Novelas Bíblicas</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210203000 -0500" stop="20261210220000 -0500" channel="5clarovideo.pe">
+    <title lang="es">24 Horas Edición Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210220000 -0500" stop="20261210230000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Esta Noche</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210230000 -0500" stop="20261210234500 -0500" channel="5clarovideo.pe">
+    <title lang="es">Vale Todo</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210234500 -0500" stop="20261211053000 -0500" channel="5clarovideo.pe">
+    <title lang="es">Macgyver</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/PANAMERICANA/EXPORTACION_WEB/SS/PANAMERICANAWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207003000 -0500" stop="20261207053000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Nutrisa</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207053000 -0500" stop="20261207060000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Udm</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207060000 -0500" stop="20261207070000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Al Día Con Willax Nacional</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207070000 -0500" stop="20261207090000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Al Día Con Willax</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207090000 -0500" stop="20261207093000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Espectaculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207093000 -0500" stop="20261207113000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Que Mañana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207113000 -0500" stop="20261207130000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Willax Noticias Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207130000 -0500" stop="20261207133000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Te Amare Por Siempre</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207133000 -0500" stop="20261207143000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Esposa Joven</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207143000 -0500" stop="20261207170000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Amor Y Fuego</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207170000 -0500" stop="20261207180000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Udm</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207180000 -0500" stop="20261207190000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Caso Cerrado</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207190000 -0500" stop="20261207200000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Willax Noticias Ed Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207200000 -0500" stop="20261207210000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Contracorriente</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207210000 -0500" stop="20261207220000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Mbas</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207220000 -0500" stop="20261207230000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Ahora Y En La Hora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207230000 -0500" stop="20261208003000 -0500" channel="12clarovideo.pe">
+    <title lang="es">La Reina Del Sur</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208003000 -0500" stop="20261208053000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Nutrisa</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Udm</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208060000 -0500" stop="20261208070000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Al Día Con Willax Nacional</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208070000 -0500" stop="20261208090000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Al Día Con Willax</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208090000 -0500" stop="20261208093000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Espectaculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208093000 -0500" stop="20261208113000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Que Mañana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208113000 -0500" stop="20261208130000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Willax Noticias Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208130000 -0500" stop="20261208133000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Te Amare Por Siempre</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208133000 -0500" stop="20261208143000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Esposa Joven</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208143000 -0500" stop="20261208170000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Amor Y Fuego</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208170000 -0500" stop="20261208180000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Udm</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208180000 -0500" stop="20261208190000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Caso Cerrado</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208190000 -0500" stop="20261208200000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Willax Noticias Ed Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208200000 -0500" stop="20261208210000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Contracorriente</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208210000 -0500" stop="20261208220000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Mbas</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208220000 -0500" stop="20261208230000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Ahora Y En La Hora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208230000 -0500" stop="20261209003000 -0500" channel="12clarovideo.pe">
+    <title lang="es">La Reina Del Sur</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209003000 -0500" stop="20261209053000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Nutrisa</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209053000 -0500" stop="20261209060000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Udm</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209060000 -0500" stop="20261209070000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Al Día Con Willax Nacional</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209070000 -0500" stop="20261209090000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Al Día Con Willax</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209090000 -0500" stop="20261209093000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Espectaculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209093000 -0500" stop="20261209113000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Que Mañana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209113000 -0500" stop="20261209130000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Willax Noticias Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209130000 -0500" stop="20261209133000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Te Amare Por Siempre</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209133000 -0500" stop="20261209143000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Esposa Joven</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209143000 -0500" stop="20261209170000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Amor Y Fuego</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209170000 -0500" stop="20261209180000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Udm</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209180000 -0500" stop="20261209190000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Caso Cerrado</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209190000 -0500" stop="20261209200000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Willax Noticias Ed Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209200000 -0500" stop="20261209210000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Contracorriente</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209210000 -0500" stop="20261209220000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Mbas</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209220000 -0500" stop="20261209230000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Ahora Y En La Hora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209230000 -0500" stop="20261210003000 -0500" channel="12clarovideo.pe">
+    <title lang="es">La Reina Del Sur</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210003000 -0500" stop="20261210053000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Nutrisa</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210053000 -0500" stop="20261210060000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Udm</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210060000 -0500" stop="20261210070000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Al Día Con Willax Nacional</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210070000 -0500" stop="20261210090000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Al Día Con Willax</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210090000 -0500" stop="20261210093000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Espectaculos</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210093000 -0500" stop="20261210113000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Que Mañana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210113000 -0500" stop="20261210130000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Willax Noticias Medio Día</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210130000 -0500" stop="20261210133000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Te Amare Por Siempre</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210133000 -0500" stop="20261210143000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Esposa Joven</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210143000 -0500" stop="20261210170000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Amor Y Fuego</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210170000 -0500" stop="20261210180000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Udm</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210180000 -0500" stop="20261210190000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Caso Cerrado</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210190000 -0500" stop="20261210200000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Willax Noticias Ed Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210200000 -0500" stop="20261210210000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Contracorriente</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210210000 -0500" stop="20261210220000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Mbas</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210220000 -0500" stop="20261210230000 -0500" channel="12clarovideo.pe">
+    <title lang="es">Ahora Y En La Hora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210230000 -0500" stop="20261211003000 -0500" channel="12clarovideo.pe">
+    <title lang="es">La Reina Del Sur</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/WILLAX/EXPORTACION_WEB/SS/WILLAXWHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207050000 -0500" stop="20261207053000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Jiwasanaka</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207053000 -0500" stop="20261207060000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Ñuqanchik</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207060000 -0500" stop="20261207083000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Primera Hora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207083000 -0500" stop="20261207090000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Deportes Express</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207090000 -0500" stop="20261207120000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Noticias Mañana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207120000 -0500" stop="20261207130000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Regiones Ahora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207130000 -0500" stop="20261207140000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Noticias Ahora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207140000 -0500" stop="20261207143000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Jiwasanaka</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207143000 -0500" stop="20261207150000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Ñuqanchik</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207150000 -0500" stop="20261207160000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Prevención Y Acción</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207160000 -0500" stop="20261207170000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Aliados Por La Seguridad</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207170000 -0500" stop="20261207180000 -0500" channel="14clarovideo.pe">
+    <title lang="es">TVPerú Noticias Tarde</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207180000 -0500" stop="20261207183000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Mercado Peruano</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207183000 -0500" stop="20261207190000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Protectores De Vida</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207190000 -0500" stop="20261207200000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Geomundo</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207200000 -0500" stop="20261207210000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Hora Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207210000 -0500" stop="20261207220000 -0500" channel="14clarovideo.pe">
+    <title lang="es">En Pared</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207220000 -0500" stop="20261207230000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Aliados Por La Seguridad</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261207230000 -0500" stop="20261208050000 -0500" channel="14clarovideo.pe">
+    <title lang="es">TVPerú Norte</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Jiwasanaka</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Ñuqanchik</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208060000 -0500" stop="20261208083000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Primera Hora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208083000 -0500" stop="20261208090000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Deportes Express</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208090000 -0500" stop="20261208120000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Noticias Mañana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208120000 -0500" stop="20261208130000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Regiones Ahora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208130000 -0500" stop="20261208140000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Noticias Ahora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208140000 -0500" stop="20261208143000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Jiwasanaka</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208143000 -0500" stop="20261208150000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Ñuqanchik</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208150000 -0500" stop="20261208160000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Prevención Y Acción</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208160000 -0500" stop="20261208170000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Aliados Por La Seguridad</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208170000 -0500" stop="20261208180000 -0500" channel="14clarovideo.pe">
+    <title lang="es">TVPerú Noticias Tarde</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208180000 -0500" stop="20261208183000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Mercado Peruano</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208183000 -0500" stop="20261208190000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Protectores De Vida</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208190000 -0500" stop="20261208200000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Geomundo</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208200000 -0500" stop="20261208210000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Hora Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208210000 -0500" stop="20261208220000 -0500" channel="14clarovideo.pe">
+    <title lang="es">En Pared</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208220000 -0500" stop="20261208230000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Aliados Por La Seguridad</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261208230000 -0500" stop="20261209050000 -0500" channel="14clarovideo.pe">
+    <title lang="es">TVPerú Norte</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209050000 -0500" stop="20261209053000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Jiwasanaka</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209053000 -0500" stop="20261209060000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Ñuqanchik</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209060000 -0500" stop="20261209083000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Primera Hora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209083000 -0500" stop="20261209090000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Deportes Express</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209090000 -0500" stop="20261209120000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Noticias Mañana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209120000 -0500" stop="20261209130000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Regiones Ahora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209130000 -0500" stop="20261209140000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Noticias Ahora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209140000 -0500" stop="20261209143000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Jiwasanaka</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209143000 -0500" stop="20261209150000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Ñuqanchik</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209150000 -0500" stop="20261209160000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Prevención Y Acción</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209160000 -0500" stop="20261209170000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Aliados Por La Seguridad</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209170000 -0500" stop="20261209180000 -0500" channel="14clarovideo.pe">
+    <title lang="es">TVPerú Noticias Tarde</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209180000 -0500" stop="20261209183000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Mercado Peruano</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209183000 -0500" stop="20261209190000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Protectores De Vida</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209190000 -0500" stop="20261209200000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Geomundo</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209200000 -0500" stop="20261209210000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Hora Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209210000 -0500" stop="20261209220000 -0500" channel="14clarovideo.pe">
+    <title lang="es">En Pared</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209220000 -0500" stop="20261209230000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Aliados Por La Seguridad</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261209230000 -0500" stop="20261210050000 -0500" channel="14clarovideo.pe">
+    <title lang="es">TVPerú Norte</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210050000 -0500" stop="20261210053000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Jiwasanaka</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210053000 -0500" stop="20261210060000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Ñuqanchik</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210060000 -0500" stop="20261210083000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Primera Hora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210083000 -0500" stop="20261210090000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Deportes Express</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210090000 -0500" stop="20261210120000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Noticias Mañana</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210120000 -0500" stop="20261210130000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Regiones Ahora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210130000 -0500" stop="20261210140000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Noticias Ahora</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210140000 -0500" stop="20261210143000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Jiwasanaka</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210143000 -0500" stop="20261210150000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Ñuqanchik</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210150000 -0500" stop="20261210160000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Prevención Y Acción</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210160000 -0500" stop="20261210170000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Aliados Por La Seguridad</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210170000 -0500" stop="20261210180000 -0500" channel="14clarovideo.pe">
+    <title lang="es">TVPerú Noticias Tarde</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210180000 -0500" stop="20261210183000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Mercado Peruano</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210183000 -0500" stop="20261210190000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Protectores De Vida</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210190000 -0500" stop="20261210200000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Geomundo</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210200000 -0500" stop="20261210210000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Hora Central</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210210000 -0500" stop="20261210220000 -0500" channel="14clarovideo.pe">
+    <title lang="es">En Pared</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210220000 -0500" stop="20261210230000 -0500" channel="14clarovideo.pe">
+    <title lang="es">Aliados Por La Seguridad</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+  <programme start="20261210230000 -0500" stop="20261211050000 -0500" channel="14clarovideo.pe">
+    <title lang="es">TVPerú Norte</title>
+    <icon src="https://clarovideocdn0.clarovideo.net/PELICULAS/TVPER73/EXPORTACION_WEB/SS/TVPER73WHORIZONTAL.jpg?size=290x163" />
+  </programme>
+</tv>
