@@ -1,0 +1,47 @@
+name: Generar programacion.xml (Todo en 1)
+
+on:
+  schedule:
+    # Todos los días a las 06:00 UTC (01:00 AM Perú/Colombia, 03:00 AM AR/CL/UY)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-programacion:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: 2. Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 3. Clonar y preparar iptv-org/epg
+        run: |
+          git clone --depth 1 https://github.com/iptv-org/epg.git epg-grabber
+          cd epg-grabber
+          npm install
+
+      - name: 4. Extraer todas las fuentes hacia programacion.xml
+        run: |
+          cp channels.xml epg-grabber/channels.xml
+          cd epg-grabber
+          npm run grab --- --channels=channels.xml --output=../programacion.xml --days=3 --maxConnections=4
+
+      - name: 5. Comprimir programacion.xml.gz
+        run: |
+          gzip -k -f programacion.xml
+
+      - name: 6. Subir programacion.xml y programacion.xml.gz al repositorio
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add programacion.xml programacion.xml.gz
+          git commit -m "Actualizar programacion.xml ($(date -u +'%Y-%m-%d %H:%M UTC'))" || exit 0
+          git push
