@@ -1,0 +1,31 @@
+name: Actualizar EPG
+on:
+  schedule:
+    - cron: '0 6 * * *' # Se ejecuta solo todos los días
+  workflow_dispatch: # Permite ejecutarlo manualmente con un botón
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar mi channels.xml
+        uses: actions/checkout@v4
+
+      - name: Descargar extractor iptv-org
+        run: |
+          git clone --depth 1 https://github.com
+          cp channels.xml epg/channels.xml
+
+      - name: Instalar y extraer EPG
+        working-directory: ./epg
+        run: |
+          npm install
+          npm run grab --- --channels=channels.xml --days=2 --output=../guide.xml
+
+      - name: Guardar guide.xml en el repositorio
+        run: |
+          git config --global user.name "GitHub Action"
+          git config --global user.email "action@github.com"
+          git add guide.xml
+          git commit -m "EPG actualizado" || exit 0
+          git push
